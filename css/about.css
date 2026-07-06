@@ -1,0 +1,604 @@
+/* ============================================
+   PREOWNED PROPERTIES — ABOUT US PAGE
+   ============================================ */
+
+/* --------------------------------------------
+   INNER PAGE HERO
+   -------------------------------------------- */
+.page-hero {
+  position: relative;
+  min-height: 52vh;
+  display: flex;
+  align-items: center;
+  padding: calc(var(--nav-height) + 48px) 0 72px;
+  overflow: hidden;
+}
+
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.page-hero-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(var(--primary-rgb), 0.88) 0%,
+    rgba(var(--primary-rgb), 0.72) 50%,
+    rgba(9, 0, 89, 0.85) 100%
+  );
+  z-index: 1;
+}
+
+.page-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.page-breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.page-breadcrumb a {
+  color: rgba(255, 255, 255, 0.75);
+  transition: color var(--transition);
+}
+
+.page-breadcrumb a:hover {
+  color: var(--accent);
+}
+
+.page-breadcrumb .separator {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.page-breadcrumb .current {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.page-hero-title {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  color: #fff;
+  margin-bottom: 16px;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.3);
+}
+
+.page-hero-desc {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* --------------------------------------------
+   OUR STORY
+   -------------------------------------------- */
+.about-story-section {
+  background: var(--background);
+}
+
+.about-story-image {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  aspect-ratio: 4/3;
+}
+
+.about-story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-story-badge {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.about-story-badge strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1;
+}
+
+.about-story-badge span {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.about-story-content .section-tag {
+  margin-bottom: 16px;
+}
+
+.about-story-content h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  color: var(--text);
+  margin-bottom: 20px;
+}
+
+.about-story-content p {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.about-story-list {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-story-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.about-story-list li i {
+  color: var(--accent);
+  font-size: 1.1rem;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------
+   MISSION & VISION
+   -------------------------------------------- */
+.mission-section {
+  background: var(--surface);
+}
+
+.mission-card {
+  height: 100%;
+  padding: 40px 32px;
+  border-radius: var(--radius-lg);
+  background: var(--background);
+  border: 1px solid var(--border);
+  transition: all var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.mission-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+
+.mission-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(var(--accent-rgb), 0.35);
+}
+
+.mission-card:hover::before {
+  opacity: 1;
+}
+
+.mission-card-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.1), rgba(var(--accent-rgb), 0.15));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.mission-card-icon i {
+  font-size: 1.6rem;
+  color: var(--primary);
+}
+
+.mission-card h3 {
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.mission-card p {
+  color: var(--muted);
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* --------------------------------------------
+   CORE VALUES
+   -------------------------------------------- */
+.values-section {
+  background: var(--background);
+}
+
+.value-card {
+  height: 100%;
+  padding: 32px 24px;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: center;
+  transition: all var(--transition);
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(var(--accent-rgb), 0.4);
+  box-shadow: var(--shadow-md);
+}
+
+.value-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), #1a0a8a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  transition: transform var(--transition);
+}
+
+.value-card:hover .value-card-icon {
+  transform: scale(1.08);
+}
+
+.value-card-icon i {
+  font-size: 1.3rem;
+  color: var(--accent);
+}
+
+.value-card h3 {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.value-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* --------------------------------------------
+   LEADERSHIP TEAM
+   -------------------------------------------- */
+.team-section {
+  background: var(--surface);
+}
+
+.team-card {
+  background: var(--background);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: all var(--transition);
+  height: 100%;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(var(--accent-rgb), 0.35);
+}
+
+.team-card-photo {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.team-card-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-card-photo img {
+  transform: scale(1.05);
+}
+
+.team-card-social {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%) translateY(12px);
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  transition: all var(--transition);
+}
+
+.team-card:hover .team-card-social {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.team-card-social a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  transition: all var(--transition);
+}
+
+.team-card-social a:hover {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+.team-card-body {
+  padding: 24px;
+  text-align: center;
+}
+
+.team-card-body h3 {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.team-card-role {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.team-card-body p {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --------------------------------------------
+   TIMELINE / MILESTONES
+   -------------------------------------------- */
+.timeline-section {
+  background: var(--background);
+}
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding-left: 32px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent), var(--primary));
+  border-radius: 2px;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -32px;
+  top: 6px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 3px solid var(--background);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.timeline-year {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.timeline-item h3 {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.timeline-item p {
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* --------------------------------------------
+   ABOUT CTA BANNER
+   -------------------------------------------- */
+.about-cta-banner {
+  background: linear-gradient(135deg, var(--primary) 0%, #1a0a8a 50%, var(--primary) 100%);
+  background-size: 200% 200%;
+  animation: gradientShift 6s ease infinite;
+  border-radius: var(--radius-xl);
+  padding: 56px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-cta-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23eabb73' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.5;
+}
+
+.about-cta-banner .cta-content {
+  position: relative;
+  z-index: 1;
+}
+
+.about-cta-banner h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.about-cta-banner p {
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 520px;
+  margin: 0 auto 28px;
+  font-size: 1.05rem;
+}
+
+.about-cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------
+   INNER PAGE NAV ACTIVE STATE
+   -------------------------------------------- */
+body.about-page .glass-nav .nav-link[href="about-us.html"] {
+  color: var(--accent) !important;
+}
+
+body.about-page .glass-nav:not(.scrolled) .nav-link[href="about-us.html"] {
+  color: var(--accent) !important;
+}
+
+body.about-page .glass-nav .nav-link[href="about-us.html"]::after {
+  width: calc(100% - 32px);
+}
+
+/* --------------------------------------------
+   RESPONSIVE — ABOUT PAGE
+   -------------------------------------------- */
+@media (max-width: 991.98px) {
+  .page-hero {
+    min-height: 44vh;
+    padding-bottom: 56px;
+  }
+
+  .about-story-badge {
+    bottom: 16px;
+    left: 16px;
+    padding: 12px 18px;
+  }
+
+  .about-story-badge strong {
+    font-size: 1.4rem;
+  }
+
+  .about-cta-banner {
+    padding: 40px 24px;
+    border-radius: var(--radius-lg);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .page-hero-title {
+    font-size: 2rem;
+  }
+
+  .mission-card {
+    padding: 28px 22px;
+  }
+
+  .timeline {
+    padding-left: 28px;
+  }
+
+  .about-cta-buttons .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .page-hero {
+    min-height: auto;
+    padding: calc(var(--nav-height) + 32px) 0 48px;
+  }
+
+  .about-story-content {
+    margin-top: 8px;
+  }
+
+  .team-card-body {
+    padding: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-cta-banner {
+    animation: none;
+  }
+}

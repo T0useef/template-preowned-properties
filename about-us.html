@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en" class="loading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Preowned Properties — our story, mission, leadership team, and commitment to premium real estate across 150+ cities.">
+  <meta name="keywords" content="about preowned properties, real estate company, property platform, our story">
+  <meta name="author" content="Preowned Properties">
+  <title>About Us | Preowned Properties</title>
+  <link rel="icon" type="image/svg+xml" href="images/icon-white.svg">
+  <link rel="apple-touch-icon" href="images/icon-white.svg">
+  <style>html.loading,html.loading body{background:#090059;overflow:hidden}</style>
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
+  </script>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="loading about-page">
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading Preowned Properties">
+    <div class="page-loader-inner">
+      <div class="brand-lockup brand-lockup-loader" id="loaderBrand">
+        <img src="images/icon-white.svg" alt="" class="brand-icon-img" id="loaderIcon" width="72" height="72" aria-hidden="true">
+      </div>
+      <p class="page-loader-tagline">
+        <span class="tagline-word">Preowned</span>
+        <span class="tagline-word tagline-accent">Properties</span>
+      </p>
+      <div class="page-loader-line" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="mainNav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" aria-label="Preowned Properties home">
+        <span class="brand-lockup">
+          <img src="images/icon-white.svg" alt="" class="brand-icon-img" id="navbarIcon" width="44" height="44" aria-hidden="true">
+          <img src="images/logo-white.svg" alt="Preowned Properties" class="brand-logo" id="navbarLogo" width="160" height="66">
+        </span>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="index.html#featured">Properties</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="index.html#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated active" href="about-us.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="index.html#how-it-works">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="index.html#testimonials">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="index.html#faq">FAQ</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+          <a href="index.html#cta" class="btn btn-premium btn-sm magnetic-btn">List Property</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="site-main" id="siteMain">
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero" id="pageHero">
+    <div class="page-hero-bg">
+      <div class="page-hero-image" style="background-image: url('images/about-us.jpg');"></div>
+      <div class="page-hero-overlay" aria-hidden="true"></div>
+    </div>
+    <div class="container page-hero-content">
+      <nav class="page-breadcrumb reveal-fade-up" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">About Us</span>
+      </nav>
+      <h1 class="page-hero-title reveal-fade-up">Redefining the <span class="gradient-text">Real Estate</span> Experience</h1>
+      <p class="page-hero-desc reveal-fade-up">We connect buyers, sellers, and renters with exceptional properties through transparency, technology, and world-class service.</p>
+    </div>
+  </section>
+
+  <!-- ===== OUR STORY ===== -->
+  <section class="about-story-section section-padding" id="our-story">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6 reveal-fade-up">
+          <div class="about-story-image">
+            <img src="images/about-us.jpg" alt="Preowned Properties team at a luxury property showcase" loading="lazy">
+            <div class="about-story-badge">
+              <strong>12+</strong>
+              <span>Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal-fade-up" style="transition-delay: 0.1s">
+          <div class="about-story-content">
+            <span class="section-tag">Our Story</span>
+            <h2>Built on Trust, Driven by <span class="gradient-text">Innovation</span></h2>
+            <p>Founded in 2014, Preowned Properties began with a simple belief: finding your next home should feel exciting, not overwhelming. What started as a boutique agency in New York has grown into a premium platform serving 150+ cities worldwide.</p>
+            <p>Today, we combine cutting-edge technology with human expertise to deliver a seamless real estate experience — from first search to final handshake. Every listing is verified, every agent is certified, and every transaction is protected.</p>
+            <ul class="about-story-list">
+              <li><i class="bi bi-check-circle-fill"></i> 15,000+ verified properties listed on our platform</li>
+              <li><i class="bi bi-check-circle-fill"></i> 350+ certified agents across major markets</li>
+              <li><i class="bi bi-check-circle-fill"></i> Bank-grade security for every transaction</li>
+              <li><i class="bi bi-check-circle-fill"></i> Award-winning customer support, 24/7</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MISSION & VISION ===== -->
+  <section class="mission-section section-padding" id="mission">
+    <div class="container">
+      <div class="section-header text-center reveal-fade-up">
+        <span class="section-tag">What Drives Us</span>
+        <h2 class="section-title">Our Mission & <span class="gradient-text">Vision</span></h2>
+        <p class="section-desc">Guiding principles that shape every decision we make and every property we represent.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 reveal-fade-up">
+          <div class="mission-card">
+            <div class="mission-card-icon"><i class="bi bi-bullseye"></i></div>
+            <h3>Our Mission</h3>
+            <p>To make premium real estate accessible to everyone by combining verified listings, trusted agents, and secure technology — so every client can buy, sell, or rent with complete confidence.</p>
+          </div>
+        </div>
+        <div class="col-md-6 reveal-fade-up" style="transition-delay: 0.1s">
+          <div class="mission-card">
+            <div class="mission-card-icon"><i class="bi bi-eye"></i></div>
+            <h3>Our Vision</h3>
+            <p>To become the world's most trusted real estate platform — where transparency replaces uncertainty, technology enhances human connection, and finding your dream property is effortless.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CORE VALUES ===== -->
+  <section class="values-section section-padding" id="values">
+    <div class="container">
+      <div class="section-header text-center reveal-fade-up">
+        <span class="section-tag">What We Stand For</span>
+        <h2 class="section-title">Our Core <span class="gradient-text">Values</span></h2>
+        <p class="section-desc">The foundation of every relationship, listing, and transaction on our platform.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 reveal-fade-up">
+          <div class="value-card">
+            <div class="value-card-icon"><i class="bi bi-shield-check"></i></div>
+            <h3>Integrity</h3>
+            <p>Honest listings, transparent pricing, and ethical practices in every deal.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.08s">
+          <div class="value-card">
+            <div class="value-card-icon"><i class="bi bi-lightning"></i></div>
+            <h3>Innovation</h3>
+            <p>AI-powered search, virtual tours, and digital contracts that save you time.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.16s">
+          <div class="value-card">
+            <div class="value-card-icon"><i class="bi bi-people"></i></div>
+            <h3>Client First</h3>
+            <p>Your goals guide our process — we listen, advise, and deliver results.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.24s">
+          <div class="value-card">
+            <div class="value-card-icon"><i class="bi bi-award"></i></div>
+            <h3>Excellence</h3>
+            <p>Premium service standards from the first inquiry to long after closing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATISTICS ===== -->
+  <section class="stats-section section-padding" id="stats">
+    <div class="stats-bg" aria-hidden="true"></div>
+    <div class="stats-overlay" aria-hidden="true"></div>
+    <div class="container stats-section-inner">
+      <div class="section-header text-center reveal-fade-up mb-5">
+        <span class="section-tag section-tag-light">By the Numbers</span>
+        <h2 class="section-title section-title-light">Our Impact in <span class="gradient-text">Numbers</span></h2>
+      </div>
+      <div class="row g-4 text-center">
+        <div class="col-6 col-lg-3 reveal-fade-up">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="bi bi-building"></i></div>
+            <div class="stat-number" data-target="15000" data-suffix="+">0</div>
+            <div class="stat-label">Properties</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.1s">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="bi bi-emoji-smile"></i></div>
+            <div class="stat-number" data-target="8000" data-suffix="+">0</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.2s">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="bi bi-geo-alt"></i></div>
+            <div class="stat-number" data-target="150" data-suffix="+">0</div>
+            <div class="stat-label">Cities</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.3s">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="bi bi-person-badge"></i></div>
+            <div class="stat-number" data-target="350" data-suffix="+">0</div>
+            <div class="stat-label">Trusted Agents</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEADERSHIP TEAM ===== -->
+  <section class="team-section section-padding" id="team">
+    <div class="container">
+      <div class="section-header text-center reveal-fade-up">
+        <span class="section-tag">Meet the Team</span>
+        <h2 class="section-title">Our <span class="gradient-text">Leadership</span></h2>
+        <p class="section-desc">Experienced professionals dedicated to transforming how the world buys, sells, and rents property.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 reveal-fade-up">
+          <article class="team-card">
+            <div class="team-card-photo">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80" alt="James Mitchell, CEO" loading="lazy">
+              <div class="team-card-social">
+                <a href="#" aria-label="James Mitchell on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="James Mitchell on Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+            <div class="team-card-body">
+              <h3>James Mitchell</h3>
+              <span class="team-card-role">Chief Executive Officer</span>
+              <p>20+ years in luxury real estate. Former VP at Global Realty Group.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.08s">
+          <article class="team-card">
+            <div class="team-card-photo">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Sarah Chen, COO" loading="lazy">
+              <div class="team-card-social">
+                <a href="#" aria-label="Sarah Chen on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Sarah Chen on Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+            <div class="team-card-body">
+              <h3>Sarah Chen</h3>
+              <span class="team-card-role">Chief Operating Officer</span>
+              <p>Operations expert who scaled three proptech startups to national reach.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.16s">
+          <article class="team-card">
+            <div class="team-card-photo">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80" alt="Michael Torres, CTO" loading="lazy">
+              <div class="team-card-social">
+                <a href="#" aria-label="Michael Torres on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Michael Torres on Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+            <div class="team-card-body">
+              <h3>Michael Torres</h3>
+              <span class="team-card-role">Chief Technology Officer</span>
+              <p>Engineering leader building the platform's AI search and security systems.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.24s">
+          <article class="team-card">
+            <div class="team-card-photo">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80" alt="Emily Watson, Head of Sales" loading="lazy">
+              <div class="team-card-social">
+                <a href="#" aria-label="Emily Watson on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Emily Watson on Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+            <div class="team-card-body">
+              <h3>Emily Watson</h3>
+              <span class="team-card-role">Head of Sales</span>
+              <p>Leads our agent network with a focus on client satisfaction and growth.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TIMELINE ===== -->
+  <section class="timeline-section section-padding" id="milestones">
+    <div class="container">
+      <div class="section-header text-center reveal-fade-up">
+        <span class="section-tag">Our Journey</span>
+        <h2 class="section-title">Key <span class="gradient-text">Milestones</span></h2>
+        <p class="section-desc">A decade of growth, innovation, and helping families find their perfect homes.</p>
+      </div>
+
+      <div class="timeline reveal-fade-up">
+        <div class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <span class="timeline-year">2014</span>
+          <h3>Company Founded</h3>
+          <p>Preowned Properties launches in New York with a mission to bring transparency to luxury real estate.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <span class="timeline-year">2017</span>
+          <h3>National Expansion</h3>
+          <p>Expanded to 25 major US cities and introduced our verified listing program.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <span class="timeline-year">2020</span>
+          <h3>Digital Platform Launch</h3>
+          <p>Launched AI-powered search, 3D virtual tours, and fully digital transaction workflows.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <span class="timeline-year">2023</span>
+          <h3>Global Reach</h3>
+          <p>Surpassed 150 cities worldwide with 350+ certified agents and 15,000+ active listings.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <span class="timeline-year">2026</span>
+          <h3>Industry Recognition</h3>
+          <p>Named "Best Premium Real Estate Platform" by Global Property Awards for the third consecutive year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="section-padding" id="about-cta">
+    <div class="container">
+      <div class="about-cta-banner reveal-fade-up">
+        <div class="cta-content">
+          <h2>Ready to Start Your <span class="gradient-text">Journey</span>?</h2>
+          <p>Whether you're buying, selling, or renting — our team is here to guide you every step of the way.</p>
+          <div class="about-cta-buttons">
+            <a href="index.html#featured" class="btn btn-premium btn-lg magnetic-btn ripple-btn">
+              <i class="bi bi-search me-2"></i>Browse Properties
+            </a>
+            <a href="index.html#cta" class="btn btn-outline-light btn-lg magnetic-btn">
+              <i class="bi bi-plus-circle me-2"></i>List Your Property
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="footer-brand mb-3" href="index.html" aria-label="Preowned Properties home">
+            <span class="brand-lockup brand-lockup-footer">
+              <img src="images/icon-blue.svg" alt="" class="brand-icon-img" width="56" height="56" aria-hidden="true">
+              <img src="images/logo-blue.svg" alt="Preowned Properties" class="brand-logo brand-logo-footer" width="200" height="82">
+            </span>
+          </a>
+          <p class="footer-desc">Your trusted partner in premium real estate. Buy, sell, and rent exceptional properties with confidence and ease.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#featured">Properties</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Property Types</h4>
+          <ul class="footer-links">
+            <li><a href="#">Apartments</a></li>
+            <li><a href="#">Villas</a></li>
+            <li><a href="#">Luxury Homes</a></li>
+            <li><a href="#">Commercial</a></li>
+            <li><a href="#">Land</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-4">
+          <h4 class="footer-heading">Contact Us</h4>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt"></i> 123 Luxury Avenue, New York, NY 10001</li>
+            <li><i class="bi bi-telephone"></i> +1 (800) 555-0199</li>
+            <li><i class="bi bi-envelope"></i> hello@preowned.com</li>
+          </ul>
+          <form class="newsletter-form mt-3" id="newsletterForm" aria-label="Newsletter signup">
+            <label for="newsletterEmail" class="visually-hidden">Email address</label>
+            <div class="input-group">
+              <input type="email" class="form-control" id="newsletterEmail" placeholder="Your email" required aria-label="Email for newsletter">
+              <button class="btn btn-premium ripple-btn" type="submit" aria-label="Subscribe">
+                <i class="bi bi-send"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Preowned Properties. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav d-lg-none" id="mobileBottomNav" aria-label="Mobile navigation">
+    <a href="index.html" class="mobile-nav-item">
+      <i class="bi bi-house-door" aria-hidden="true"></i>
+      <span>Home</span>
+    </a>
+    <a href="index.html#featured" class="mobile-nav-item">
+      <i class="bi bi-buildings" aria-hidden="true"></i>
+      <span>Properties</span>
+    </a>
+    <button type="button" class="mobile-nav-item mobile-nav-menu" id="mobileNavMenuBtn" aria-expanded="false" aria-controls="mobileNavMenu" aria-label="Open menu">
+      <span class="mobile-nav-menu-icon" aria-hidden="true">
+        <i class="bi bi-grid-fill mobile-nav-menu-open-icon"></i>
+        <i class="bi bi-x-lg mobile-nav-menu-close-icon"></i>
+      </span>
+      <span>Menu</span>
+    </button>
+    <a href="about-us.html" class="mobile-nav-item active">
+      <i class="bi bi-info-circle" aria-hidden="true"></i>
+      <span>About</span>
+    </a>
+    <a href="index.html#faq" class="mobile-nav-item">
+      <i class="bi bi-question-circle" aria-hidden="true"></i>
+      <span>FAQ</span>
+    </a>
+  </nav>
+
+  <div class="mobile-nav-overlay d-lg-none" id="mobileNavOverlay" hidden></div>
+
+  <div class="mobile-nav-sheet d-lg-none" id="mobileNavMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="mobile-nav-sheet-header">
+      <div>
+        <p class="mobile-nav-sheet-eyebrow">Explore</p>
+        <h3 class="mobile-nav-sheet-title">Menu</h3>
+      </div>
+      <button type="button" class="mobile-nav-sheet-close" id="mobileNavMenuClose" aria-label="Close menu">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-sheet-list">
+      <li>
+        <a href="about-us.html" class="mobile-nav-sheet-link active">
+          <span class="mobile-nav-sheet-link-icon"><i class="bi bi-patch-check" aria-hidden="true"></i></span>
+          <span class="mobile-nav-sheet-link-text">
+            <strong>About Us</strong>
+            <small>Our story &amp; team</small>
+          </span>
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a href="index.html#categories" class="mobile-nav-sheet-link">
+          <span class="mobile-nav-sheet-link-icon"><i class="bi bi-grid" aria-hidden="true"></i></span>
+          <span class="mobile-nav-sheet-link-text">
+            <strong>Categories</strong>
+            <small>Browse property types</small>
+          </span>
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a href="index.html#how-it-works" class="mobile-nav-sheet-link">
+          <span class="mobile-nav-sheet-link-icon"><i class="bi bi-signpost-split" aria-hidden="true"></i></span>
+          <span class="mobile-nav-sheet-link-text">
+            <strong>How It Works</strong>
+            <small>Your journey in 4 steps</small>
+          </span>
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a href="index.html#cta" class="mobile-nav-sheet-link">
+          <span class="mobile-nav-sheet-link-icon"><i class="bi bi-plus-circle" aria-hidden="true"></i></span>
+          <span class="mobile-nav-sheet-link-text">
+            <strong>List Property</strong>
+            <small>Sell or rent with us</small>
+          </span>
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/about.js"></script>
+</body>
+</html>

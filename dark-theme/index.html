@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en" class="loading theme-dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Preowned Properties — Buy, sell, and rent premium real estate. Verified listings, trusted agents, and seamless transactions across 150+ cities.">
+  <meta name="keywords" content="real estate, buy property, rent property, luxury homes, preowned properties">
+  <meta name="author" content="Preowned Properties">
+  <title>Preowned Properties | Buy, Sell & Rent Premium Real Estate — Dark</title>
+  <link rel="icon" type="image/svg+xml" href="../images/icon-white.svg">
+  <link rel="apple-touch-icon" href="../images/icon-white.svg">
+  <style>html.loading,html.loading body{background:#0b0b14;overflow:hidden}</style>
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
+  </script>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Select2 -->
+  <link href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="loading theme-dark">
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading Preowned Properties">
+    <div class="page-loader-inner">
+      <div class="brand-lockup brand-lockup-loader" id="loaderBrand">
+        <img src="../images/icon-white.svg" alt="" class="brand-icon-img" id="loaderIcon" width="72" height="72" aria-hidden="true">
+      </div>
+      <p class="page-loader-tagline">
+        <span class="tagline-word">Preowned</span>
+        <span class="tagline-word tagline-accent">Properties</span>
+      </p>
+      <div class="page-loader-line" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="mainNav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#hero" aria-label="Preowned Properties home">
+        <span class="brand-lockup">
+          <img src="../images/icon-white.svg" alt="" class="brand-icon-img" id="navbarIcon" width="44" height="44" aria-hidden="true">
+          <img src="../images/logo-white.svg" alt="Preowned Properties" class="brand-logo" id="navbarLogo" width="160" height="66">
+        </span>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="#featured">Properties</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="#why-us">Why Us</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="#how-it-works">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="#testimonials">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-animated" href="#faq">FAQ</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+          <a href="#cta" class="btn btn-premium btn-sm magnetic-btn">List Property</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="site-main" id="siteMain">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg">
+      <div class="hero-image" style="background-image: url('../images/hero.webp');"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 text-center">
+          <span class="hero-badge reveal-fade-up d-none">Premium Real Estate Platform</span>
+          <h1 class="hero-title reveal-fade-up">
+            Discover Your <span class="gradient-text">Dream Home</span> with Confidence
+          </h1>
+          <p class="hero-subtitle reveal-fade-up">
+            Buy, sell, and rent <span class="highlight-word">exceptional properties</span> through a trusted platform built for modern living.
+          </p>
+          <div class="hero-cta reveal-fade-up d-none">
+            <a href="#featured" class="btn btn-premium btn-lg magnetic-btn ripple-btn">
+              <i class="bi bi-search me-2"></i>Explore Properties
+            </a>
+            <a href="#how-it-works" class="btn btn-outline-premium btn-lg magnetic-btn">
+              <i class="bi bi-play-circle me-2"></i>How It Works
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property Search Box -->
+      <div class="search-box reveal-zoom-in">
+        <div class="search-toggle" role="group" aria-label="Buy or Rent">
+          <button type="button" class="search-toggle-btn active" data-type="buy">Buy</button>
+          <button type="button" class="search-toggle-btn" data-type="rent">Rent</button>
+        </div>
+        <form class="search-form" id="propertySearchForm" aria-label="Property search">
+          <div class="search-field">
+            <label for="searchLocation"><i class="bi bi-geo-alt"></i></label>
+            <input type="text" id="searchLocation" placeholder="Location" aria-label="Location">
+          </div>
+          <div class="search-field">
+            <label for="searchType"><i class="bi bi-house"></i></label>
+            <select id="searchType" aria-label="Property type">
+              <option value="">Property Type</option>
+              <option value="apartment">Apartment</option>
+              <option value="villa">Villa</option>
+              <option value="townhouse">Townhouse</option>
+              <option value="office">Office</option>
+              <option value="commercial">Commercial</option>
+              <option value="luxury">Luxury Home</option>
+              <option value="land">Land</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="searchBudget"><i class="bi bi-currency-dollar"></i></label>
+            <select id="searchBudget" aria-label="Budget">
+              <option value="">Budget</option>
+              <option value="100k">Up to $100K</option>
+              <option value="250k">$100K – $250K</option>
+              <option value="500k">$250K – $500K</option>
+              <option value="1m">$500K – $1M</option>
+              <option value="1m+">$1M+</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="searchBedrooms"><i class="bi bi-door-open"></i></label>
+            <select id="searchBedrooms" aria-label="Bedrooms">
+              <option value="">Bedrooms</option>
+              <option value="1">1+</option>
+              <option value="2">2+</option>
+              <option value="3">3+</option>
+              <option value="4">4+</option>
+              <option value="5">5+</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-search ripple-btn" aria-label="Search properties">
+            <i class="bi bi-search"></i>
+            <span>Search</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUSTED PARTNERS ===== -->
+  <section class="partners-section" id="partners" aria-label="Trusted partners">
+    <div class="partners-marquee">
+      <div class="partners-track">
+        <div class="partner-logo"><i class="bi bi-bank2"></i><span>Capital Trust</span></div>
+        <div class="partner-logo"><i class="bi bi-building"></i><span>Urban Estates</span></div>
+        <div class="partner-logo"><i class="bi bi-gem"></i><span>Luxury Living</span></div>
+        <div class="partner-logo"><i class="bi bi-shield-check"></i><span>SecureHomes</span></div>
+        <div class="partner-logo"><i class="bi bi-globe2"></i><span>Global Realty</span></div>
+        <div class="partner-logo"><i class="bi bi-house-heart"></i><span>Prime Properties</span></div>
+        <div class="partner-logo"><i class="bi bi-bank2"></i><span>Capital Trust</span></div>
+        <div class="partner-logo"><i class="bi bi-building"></i><span>Urban Estates</span></div>
+        <div class="partner-logo"><i class="bi bi-gem"></i><span>Luxury Living</span></div>
+        <div class="partner-logo"><i class="bi bi-shield-check"></i><span>SecureHomes</span></div>
+        <div class="partner-logo"><i class="bi bi-globe2"></i><span>Global Realty</span></div>
+        <div class="partner-logo"><i class="bi bi-house-heart"></i><span>Prime Properties</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PROPERTIES ===== -->
+  <section class="featured-section section-padding" id="featured">
+    <div class="container">
+      <div class="section-header text-center reveal-fade-up">
+        <h2 class="section-title">Featured <span class="gradient-text">Properties</span></h2>
+        <p class="section-desc">Handpicked premium listings from our most trusted agents worldwide.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Property Card 1 -->
+        <div class="col-md-6 col-lg-4 reveal-fade-up">
+          <article class="property-card">
+            <div class="property-gallery">
+              <div class="property-gallery-viewport">
+                <div class="property-gallery-track">
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80" alt="Modern Luxury Villa exterior" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Modern Luxury Villa living room" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600047509808-ba8f99d2cdde?w=600&q=80" alt="Modern Luxury Villa pool" loading="lazy"></div>
+                </div>
+              </div>
+              <button type="button" class="gallery-nav gallery-prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+              <button type="button" class="gallery-nav gallery-next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+              <div class="gallery-dots"></div>
+              <span class="gallery-counter">1 / 3</span>
+              <span class="property-badge featured-badge">Featured</span>
+              <span class="property-type-badge">For Sale</span>
+              <button class="favorite-btn" aria-label="Add to favorites"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="property-body">
+              <h3 class="property-title">Modern Luxury Villa</h3>
+              <p class="property-location"><i class="bi bi-geo-alt"></i> Beverly Hills, CA</p>
+              <p class="property-price">$4,250,000</p>
+              <div class="property-meta">
+                <span><i class="bi bi-door-open"></i> 5 Beds</span>
+                <span><i class="bi bi-droplet"></i> 4 Baths</span>
+                <span><i class="bi bi-arrows-angle-expand"></i> 4,200 sqft</span>
+              </div>
+              <div class="property-footer">
+                <div class="agent-info">
+                  <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=80&q=80" alt="Agent James Mitchell" loading="lazy">
+                  <span>James Mitchell</span>
+                </div>
+                <a href="#" class="btn btn-view-details">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Property Card 2 -->
+        <div class="col-md-6 col-lg-4 reveal-fade-up" style="transition-delay: 0.1s">
+          <article class="property-card">
+            <div class="property-gallery">
+              <div class="property-gallery-viewport">
+                <div class="property-gallery-track">
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="Penthouse Suite exterior" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1502672260269-1c1ef2d93688?w=600&q=80" alt="Penthouse Suite interior" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1613977257592-487b45f003c4?w=600&q=80" alt="Penthouse Suite view" loading="lazy"></div>
+                </div>
+              </div>
+              <button type="button" class="gallery-nav gallery-prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+              <button type="button" class="gallery-nav gallery-next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+              <div class="gallery-dots"></div>
+              <span class="gallery-counter">1 / 3</span>
+              <span class="property-badge featured-badge">Featured</span>
+              <span class="property-type-badge rent">For Rent</span>
+              <button class="favorite-btn" aria-label="Add to favorites"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="property-body">
+              <h3 class="property-title">Penthouse Suite</h3>
+              <p class="property-location"><i class="bi bi-geo-alt"></i> Manhattan, NY</p>
+              <p class="property-price">$12,500<span class="price-period">/mo</span></p>
+              <div class="property-meta">
+                <span><i class="bi bi-door-open"></i> 3 Beds</span>
+                <span><i class="bi bi-droplet"></i> 3 Baths</span>
+                <span><i class="bi bi-arrows-angle-expand"></i> 2,800 sqft</span>
+              </div>
+              <div class="property-footer">
+                <div class="agent-info">
+                  <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=80&q=80" alt="Agent Sarah Chen" loading="lazy">
+                  <span>Sarah Chen</span>
+                </div>
+                <a href="#" class="btn btn-view-details">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Property Card 3 -->
+        <div class="col-md-6 col-lg-4 reveal-fade-up" style="transition-delay: 0.2s">
+          <article class="property-card">
+            <div class="property-gallery">
+              <div class="property-gallery-viewport">
+                <div class="property-gallery-track">
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Contemporary Estate exterior" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&q=80" alt="Contemporary Estate kitchen" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=600&q=80" alt="Contemporary Estate bedroom" loading="lazy"></div>
+                </div>
+              </div>
+              <button type="button" class="gallery-nav gallery-prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+              <button type="button" class="gallery-nav gallery-next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+              <div class="gallery-dots"></div>
+              <span class="gallery-counter">1 / 3</span>
+              <span class="property-badge featured-badge">Featured</span>
+              <span class="property-type-badge">For Sale</span>
+              <button class="favorite-btn" aria-label="Add to favorites"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="property-body">
+              <h3 class="property-title">Contemporary Estate</h3>
+              <p class="property-location"><i class="bi bi-geo-alt"></i> Miami Beach, FL</p>
+              <p class="property-price">$3,890,000</p>
+              <div class="property-meta">
+                <span><i class="bi bi-door-open"></i> 4 Beds</span>
+                <span><i class="bi bi-droplet"></i> 3 Baths</span>
+                <span><i class="bi bi-arrows-angle-expand"></i> 3,500 sqft</span>
+              </div>
+              <div class="property-footer">
+                <div class="agent-info">
+                  <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Agent Michael Torres" loading="lazy">
+                  <span>Michael Torres</span>
+                </div>
+                <a href="#" class="btn btn-view-details">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Property Card 4 -->
+        <div class="col-md-6 col-lg-4 reveal-fade-up">
+          <article class="property-card">
+            <div class="property-gallery">
+              <div class="property-gallery-viewport">
+                <div class="property-gallery-track">
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Skyline Apartment exterior" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1560448204-e02f511a6c5d?w=600&q=80" alt="Skyline Apartment living area" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&q=80" alt="Skyline Apartment bedroom" loading="lazy"></div>
+                </div>
+              </div>
+              <button type="button" class="gallery-nav gallery-prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+              <button type="button" class="gallery-nav gallery-next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+              <div class="gallery-dots"></div>
+              <span class="gallery-counter">1 / 3</span>
+              <span class="property-badge featured-badge">Featured</span>
+              <span class="property-type-badge rent">For Rent</span>
+              <button class="favorite-btn" aria-label="Add to favorites"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="property-body">
+              <h3 class="property-title">Skyline Apartment</h3>
+              <p class="property-location"><i class="bi bi-geo-alt"></i> Chicago, IL</p>
+              <p class="property-price">$4,200<span class="price-period">/mo</span></p>
+              <div class="property-meta">
+                <span><i class="bi bi-door-open"></i> 2 Beds</span>
+                <span><i class="bi bi-droplet"></i> 2 Baths</span>
+                <span><i class="bi bi-arrows-angle-expand"></i> 1,450 sqft</span>
+              </div>
+              <div class="property-footer">
+                <div class="agent-info">
+                  <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&q=80" alt="Agent Emily Watson" loading="lazy">
+                  <span>Emily Watson</span>
+                </div>
+                <a href="#" class="btn btn-view-details">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Property Card 5 -->
+        <div class="col-md-6 col-lg-4 reveal-fade-up" style="transition-delay: 0.1s">
+          <article class="property-card">
+            <div class="property-gallery">
+              <div class="property-gallery-viewport">
+                <div class="property-gallery-track">
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80" alt="Mediterranean Villa exterior" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600585152914-f3c0e4b8d2cc?w=600&q=80" alt="Mediterranean Villa patio" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=600&q=80" alt="Mediterranean Villa interior" loading="lazy"></div>
+                </div>
+              </div>
+              <button type="button" class="gallery-nav gallery-prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+              <button type="button" class="gallery-nav gallery-next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+              <div class="gallery-dots"></div>
+              <span class="gallery-counter">1 / 3</span>
+              <span class="property-badge featured-badge">Featured</span>
+              <span class="property-type-badge">For Sale</span>
+              <button class="favorite-btn" aria-label="Add to favorites"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="property-body">
+              <h3 class="property-title">Mediterranean Villa</h3>
+              <p class="property-location"><i class="bi bi-geo-alt"></i> Austin, TX</p>
+              <p class="property-price">$2,150,000</p>
+              <div class="property-meta">
+                <span><i class="bi bi-door-open"></i> 4 Beds</span>
+                <span><i class="bi bi-droplet"></i> 3 Baths</span>
+                <span><i class="bi bi-arrows-angle-expand"></i> 3,100 sqft</span>
+              </div>
+              <div class="property-footer">
+                <div class="agent-info">
+                  <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=80&q=80" alt="Agent David Park" loading="lazy">
+                  <span>David Park</span>
+                </div>
+                <a href="#" class="btn btn-view-details">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Property Card 6 -->
+        <div class="col-md-6 col-lg-4 reveal-fade-up" style="transition-delay: 0.2s">
+          <article class="property-card">
+            <div class="property-gallery">
+              <div class="property-gallery-viewport">
+                <div class="property-gallery-track">
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600047509808-ba8f99d2cdde?w=600&q=80" alt="Waterfront Retreat exterior" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Waterfront Retreat facade" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Waterfront Retreat interior" loading="lazy"></div>
+                  <div class="property-gallery-slide"><img src="https://images.unsplash.com/photo-1600210492496-724fe5c67fb0?w=600&q=80" alt="Waterfront Retreat kitchen" loading="lazy"></div>
+                </div>
+              </div>
+              <button type="button" class="gallery-nav gallery-prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+              <button type="button" class="gallery-nav gallery-next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+              <div class="gallery-dots"></div>
+              <span class="gallery-counter">1 / 4</span>
+              <span class="property-badge featured-badge">Featured</span>
+              <span class="property-type-badge">For Sale</span>
+              <button class="favorite-btn" aria-label="Add to favorites"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="property-body">
+              <h3 class="property-title">Waterfront Retreat</h3>
+              <p class="property-location"><i class="bi bi-geo-alt"></i> Seattle, WA</p>
+              <p class="property-price">$5,600,000</p>
+              <div class="property-meta">
+                <span><i class="bi bi-door-open"></i> 6 Beds</span>
+                <span><i class="bi bi-droplet"></i> 5 Baths</span>
+                <span><i class="bi bi-arrows-angle-expand"></i> 5,400 sqft</span>
+              </div>
+              <div class="property-footer">
+                <div class="agent-info">
+                  <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=80&q=80" alt="Agent Lisa Anderson" loading="lazy">
+                  <span>Lisa Anderson</span>
+                </div>
+                <a href="#" class="btn btn-view-details">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="text-center mt-5 reveal-fade-up">
+        <a href="#" class="btn btn-outline-premium btn-lg btn-view-all">View All Properties <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROPERTY CATEGORIES ===== -->
+  <section class="categories-section section-padding" id="categories">
+    <div class="container">
+      <div class="section-header text-center reveal-fade-up">
+        <!-- <span class="section-tag">Browse by Type</span> -->
+        <h2 class="section-title">Property <span class="gradient-text">Categories</span></h2>
+        <p class="section-desc">Find exactly what you're looking for across our diverse portfolio.</p>
+      </div>
+
+      <div class="categories-strip-outer reveal-fade-up">
+        <div class="categories-strip">
+        <div class="category-card-slot">
+        <a href="#" class="category-card cat-apartments">
+          <div class="category-icon"><i class="bi bi-buildings"></i></div>
+          <h3>Apartments</h3>
+          <span class="category-count">2,450 Properties</span>
+        </a>
+        </div>
+        <div class="category-card-slot">
+        <a href="#" class="category-card cat-villas">
+          <div class="category-icon"><i class="bi bi-house"></i></div>
+          <h3>Villas</h3>
+          <span class="category-count">1,280 Properties</span>
+        </a>
+        </div>
+        <div class="category-card-slot">
+        <a href="#" class="category-card cat-townhouses">
+          <div class="category-icon"><i class="bi bi-houses"></i></div>
+          <h3>Townhouses</h3>
+          <span class="category-count">890 Properties</span>
+        </a>
+        </div>
+        <div class="category-card-slot">
+        <a href="#" class="category-card cat-offices">
+          <div class="category-icon"><i class="bi bi-building"></i></div>
+          <h3>Offices</h3>
+          <span class="category-count">620 Properties</span>
+        </a>
+        </div>
+        <div class="category-card-slot">
+        <a href="#" class="category-card cat-commercial">
+          <div class="category-icon"><i class="bi bi-shop"></i></div>
+          <h3>Commercial</h3>
+          <span class="category-count">540 Properties</span>
+        </a>
+        </div>
+        <div class="category-card-slot">
+        <a href="#" class="category-card cat-luxury">
+          <div class="category-icon"><i class="bi bi-gem"></i></div>
+          <h3>Luxury Homes</h3>
+          <span class="category-count">380 Properties</span>
+        </a>
+        </div>
+        <div class="category-card-slot">
+        <a href="#" class="category-card cat-land">
+          <div class="category-icon"><i class="bi bi-tree"></i></div>
+          <h3>Land</h3>
+          <span class="category-count">1,120 Properties</span>
+        </a>
+        </div>
+        <div class="category-card-slot">
+        <a href="#" class="category-card cat-vacation">
+          <div class="category-icon"><i class="bi bi-umbrella"></i></div>
+          <h3>Vacation Homes</h3>
+          <span class="category-count">720 Properties</span>
+        </a>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="why-section" id="why-us">
+    <div class="why-section-bg" aria-hidden="true"></div>
+    <div class="why-section-overlay" aria-hidden="true"></div>
+
+    <div class="why-section-inner section-padding">
+      <div class="container">
+        <div class="why-section-header text-center reveal-fade-up">
+          <span class="section-tag section-tag-light">Our Advantage</span>
+          <h2 class="section-title section-title-light">Why Choose <span class="gradient-text">Preowned</span></h2>
+          <p class="section-desc section-desc-light mx-auto">We redefine the real estate experience with transparency, technology, and unmatched service quality.</p>
+        </div>
+
+        <div class="row g-4 why-cards-grid">
+          <div class="col-md-6 col-lg-4 reveal-fade-up">
+            <div class="why-card">
+              <div class="why-card-icon"><i class="bi bi-shield-check"></i></div>
+              <h3>Verified Listings</h3>
+              <p>Every property is thoroughly vetted and authenticated by our expert team.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-fade-up" style="transition-delay: 0.08s">
+            <div class="why-card">
+              <div class="why-card-icon"><i class="bi bi-person-badge"></i></div>
+              <h3>Trusted Agents</h3>
+              <p>350+ certified professionals dedicated to finding your perfect match.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-fade-up" style="transition-delay: 0.16s">
+            <div class="why-card">
+              <div class="why-card-icon"><i class="bi bi-lock"></i></div>
+              <h3>Secure Transactions</h3>
+              <p>Bank-grade encryption and escrow services protect every deal.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-fade-up" style="transition-delay: 0.24s">
+            <div class="why-card">
+              <div class="why-card-icon"><i class="bi bi-headset"></i></div>
+              <h3>24/7 Support</h3>
+              <p>Round-the-clock assistance whenever you need guidance.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-fade-up" style="transition-delay: 0.32s">
+            <div class="why-card">
+              <div class="why-card-icon"><i class="bi bi-search"></i></div>
+              <h3>Smart Search</h3>
+              <p>AI-powered filters help you discover properties that match your lifestyle.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-fade-up" style="transition-delay: 0.4s">
+            <div class="why-card">
+              <div class="why-card-icon"><i class="bi bi-tag"></i></div>
+              <h3>Best Prices</h3>
+              <p>Competitive market analysis ensures you get optimal value.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-section section-padding" id="how-it-works">
+    <div class="container">
+      <div class="section-header text-center reveal-fade-up">
+        <span class="section-tag">Simple Process</span>
+        <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+        <p class="section-desc">Four seamless steps from search to your new home.</p>
+      </div>
+
+      <div class="how-flow reveal-fade-up">
+        <svg class="how-flow-path" viewBox="0 0 1200 280" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="howLineGrad" gradientUnits="userSpaceOnUse" x1="0" y1="140" x2="1200" y2="140">
+              <stop offset="0%" stop-color="#eabb73" />
+              <stop offset="28%" stop-color="#eabb73" />
+              <stop offset="50%" stop-color="#7b6bb8" />
+              <stop offset="72%" stop-color="#d4a96a" />
+              <stop offset="100%" stop-color="#eabb73" />
+            </linearGradient>
+            <filter id="howLineGlow" x="-8%" y="-30%" width="116%" height="160%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <path
+            class="how-flow-path-line how-flow-path-glow"
+            pathLength="1200"
+            d="M 0 60 L 52 60 Q 72 60 72 60 L 276 60 Q 300 60 300 84 L 300 196 Q 300 220 324 220 L 576 220 Q 600 220 600 196 L 600 84 Q 600 60 624 60 L 876 60 Q 900 60 900 84 L 900 196 Q 900 220 924 220 L 1104 220 Q 1128 220 1148 220 L 1200 220"
+          />
+          <path
+            class="how-flow-path-line"
+            pathLength="1200"
+            d="M 0 60 L 52 60 Q 72 60 72 60 L 276 60 Q 300 60 300 84 L 300 196 Q 300 220 324 220 L 576 220 Q 600 220 600 196 L 600 84 Q 600 60 624 60 L 876 60 Q 900 60 900 84 L 900 196 Q 900 220 924 220 L 1104 220 Q 1128 220 1148 220 L 1200 220"
+          />
+        </svg>
+
+        <div class="how-flow-marker how-flow-marker-start" aria-hidden="true">
+          <i class="bi bi-person-walking"></i>
+        </div>
+        <div class="how-flow-marker how-flow-marker-end" aria-hidden="true">
+          <i class="bi bi-house-check"></i>
+        </div>
+
+        <div class="how-flow-steps">
+          <div class="how-step reveal-fade-up">
+            <div class="how-step-icon"><i class="bi bi-search"></i></div>
+            <div class="how-step-value">01</div>
+            <p class="how-step-label">Search Property</p>
+          </div>
+          <div class="how-step reveal-fade-up" style="transition-delay: 0.1s">
+            <div class="how-step-icon"><i class="bi bi-calendar-check"></i></div>
+            <div class="how-step-value">02</div>
+            <p class="how-step-label">Schedule Visit</p>
+          </div>
+          <div class="how-step reveal-fade-up" style="transition-delay: 0.2s">
+            <div class="how-step-icon"><i class="bi bi-file-earmark-text"></i></div>
+            <div class="how-step-value">03</div>
+            <p class="how-step-label">Complete Documentation</p>
+          </div>
+          <div class="how-step reveal-fade-up" style="transition-delay: 0.3s">
+            <div class="how-step-icon"><i class="bi bi-house-check"></i></div>
+            <div class="how-step-value">04</div>
+            <p class="how-step-label">Move Into Your New Home</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATISTICS ===== -->
+  <section class="stats-section section-padding" id="stats">
+    <div class="stats-bg" aria-hidden="true"></div>
+    <div class="stats-overlay" aria-hidden="true"></div>
+    <div class="container stats-section-inner">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-lg-3 reveal-fade-up">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="bi bi-building"></i></div>
+            <div class="stat-number" data-target="15000" data-suffix="+">0</div>
+            <div class="stat-label">Properties</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.1s">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="bi bi-emoji-smile"></i></div>
+            <div class="stat-number" data-target="8000" data-suffix="+">0</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.2s">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="bi bi-geo-alt"></i></div>
+            <div class="stat-number" data-target="150" data-suffix="+">0</div>
+            <div class="stat-label">Cities</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-fade-up" style="transition-delay: 0.3s">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="bi bi-person-badge"></i></div>
+            <div class="stat-number" data-target="350" data-suffix="+">0</div>
+            <div class="stat-label">Trusted Agents</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section section-padding" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center reveal-fade-up">
+        <h2 class="section-title">What Our <span class="gradient-text">Clients Say</span></h2>
+        <p class="section-desc">Real experiences from homeowners who found their dream properties with us.</p>
+      </div>
+
+      <div class="testimonials-wrapper reveal-fade-up">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-slide">
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <blockquote>"Preowned made our home-buying journey effortless. From the first search to closing day, their team was professional, responsive, and genuinely cared about finding us the perfect home."</blockquote>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Rachel Thompson" loading="lazy">
+                <div>
+                  <strong>Rachel Thompson</strong>
+                  <span>Purchased: Modern Villa, Austin</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <blockquote>"As a first-time buyer, I was nervous about the process. The smart search tools and dedicated agent support gave me confidence every step of the way. Highly recommend!"</blockquote>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Marcus Williams" loading="lazy">
+                <div>
+                  <strong>Marcus Williams</strong>
+                  <span>Purchased: Skyline Apartment, Chicago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+              </div>
+              <blockquote>"We sold our property in just two weeks at above asking price. The platform's reach and marketing tools are unmatched in the industry. Truly a premium experience."</blockquote>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Jennifer &amp; Tom Hayes" loading="lazy">
+                <div>
+                  <strong>Jennifer &amp; Tom Hayes</strong>
+                  <span>Sold: Waterfront Estate, Seattle</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <blockquote>"Renting through Preowned was seamless. Virtual tours saved us time, and the documentation process was completely digital. We found our dream rental in Manhattan within days."</blockquote>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Alex Rivera" loading="lazy">
+                <div>
+                  <strong>Alex Rivera</strong>
+                  <span>Rented: Penthouse Suite, Manhattan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots" role="tablist" aria-label="Testimonial navigation"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq-section section-padding" id="faq">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="section-header text-center reveal-fade-up">
+            <span class="section-tag">Got Questions?</span>
+            <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+            <p class="section-desc">Everything you need to know about buying, selling, and renting with Preowned.</p>
+          </div>
+
+          <div class="accordion faq-accordion reveal-fade-up" id="faqAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                  How do I list my property on Preowned?
+                </button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Simply click "List Property" and create your account. Upload high-quality photos, add property details, and set your price. Our team will verify your listing within 24 hours, and it will go live on our platform.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                  Are all listings verified?
+                </button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes. Every property on Preowned undergoes a rigorous verification process including ownership documentation, photo authentication, and on-site inspection when applicable. Look for the verified badge on each listing.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                  What fees are involved in buying or selling?
+                </button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Buyers pay no platform fees. Sellers pay a competitive 1.5% commission only upon successful sale. Rental listings are free for the first 30 days, with optional premium promotion packages available.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                  Can I schedule virtual property tours?
+                </button>
+              </h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Absolutely. Most of our listings offer 3D virtual tours and live video walkthroughs with agents. You can schedule tours directly from any property page at times that work for you.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                  How secure are transactions on the platform?
+                </button>
+              </h3>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We use bank-grade SSL encryption, secure escrow services, and digital contract signing through trusted partners. All financial transactions are protected and monitored for fraud prevention.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg" aria-hidden="true">
+      <div class="cta-gradient"></div>
+      <div class="cta-shape cta-shape-1"></div>
+      <div class="cta-shape cta-shape-2"></div>
+      <div class="cta-shape cta-shape-3"></div>
+    </div>
+    <div class="container position-relative">
+      <div class="cta-content text-center reveal-fade-up">
+        <h2 class="cta-title">Ready to Find Your <span class="gradient-text">Dream Property</span>?</h2>
+        <p class="cta-desc">Join thousands of satisfied homeowners. Start your journey today with Preowned Properties.</p>
+        <div class="cta-buttons">
+          <a href="#featured" class="btn btn-premium btn-lg magnetic-btn ripple-btn glow-btn">
+            <i class="bi bi-search me-2"></i>Browse Properties
+          </a>
+          <a href="#" class="btn btn-outline-light btn-lg magnetic-btn">
+            <i class="bi bi-plus-circle me-2"></i>List Your Property
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="footer-brand mb-3" href="#hero" aria-label="Preowned Properties home">
+            <span class="brand-lockup brand-lockup-footer">
+              <img src="../images/icon-white.svg" alt="" class="brand-icon-img" width="56" height="56" aria-hidden="true">
+              <img src="../images/logo-white.svg" alt="Preowned Properties" class="brand-logo brand-logo-footer" width="200" height="82">
+            </span>
+          </a>
+          <p class="footer-desc">Your trusted partner in premium real estate. Buy, sell, and rent exceptional properties with confidence and ease.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#featured">Properties</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#why-us">About Us</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Property Types</h4>
+          <ul class="footer-links">
+            <li><a href="#">Apartments</a></li>
+            <li><a href="#">Villas</a></li>
+            <li><a href="#">Luxury Homes</a></li>
+            <li><a href="#">Commercial</a></li>
+            <li><a href="#">Land</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-4">
+          <h4 class="footer-heading">Contact Us</h4>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt"></i> 123 Luxury Avenue, New York, NY 10001</li>
+            <li><i class="bi bi-telephone"></i> +1 (800) 555-0199</li>
+            <li><i class="bi bi-envelope"></i> hello@preowned.com</li>
+          </ul>
+          <form class="newsletter-form mt-3" id="newsletterForm" aria-label="Newsletter signup">
+            <label for="newsletterEmail" class="visually-hidden">Email address</label>
+            <div class="input-group">
+              <input type="email" class="form-control" id="newsletterEmail" placeholder="Your email" required aria-label="Email for newsletter">
+              <button class="btn btn-premium ripple-btn" type="submit" aria-label="Subscribe">
+                <i class="bi bi-send"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Preowned Properties. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav d-lg-none" id="mobileBottomNav" aria-label="Mobile navigation">
+    <a href="#hero" class="mobile-nav-item" data-nav-section="hero">
+      <i class="bi bi-house-door" aria-hidden="true"></i>
+      <span>Home</span>
+    </a>
+    <a href="#featured" class="mobile-nav-item" data-nav-section="featured">
+      <i class="bi bi-buildings" aria-hidden="true"></i>
+      <span>Properties</span>
+    </a>
+    <button type="button" class="mobile-nav-item mobile-nav-menu" id="mobileNavMenuBtn" aria-expanded="false" aria-controls="mobileNavMenu" aria-label="Open menu">
+      <span class="mobile-nav-menu-icon" aria-hidden="true">
+        <i class="bi bi-grid-fill mobile-nav-menu-open-icon"></i>
+        <i class="bi bi-x-lg mobile-nav-menu-close-icon"></i>
+      </span>
+      <span>Menu</span>
+    </button>
+    <a href="#testimonials" class="mobile-nav-item" data-nav-section="testimonials">
+      <i class="bi bi-star" aria-hidden="true"></i>
+      <span>Reviews</span>
+    </a>
+    <a href="#faq" class="mobile-nav-item" data-nav-section="faq">
+      <i class="bi bi-question-circle" aria-hidden="true"></i>
+      <span>FAQ</span>
+    </a>
+  </nav>
+
+  <div class="mobile-nav-overlay d-lg-none" id="mobileNavOverlay" hidden></div>
+
+  <div class="mobile-nav-sheet d-lg-none" id="mobileNavMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="mobile-nav-sheet-header">
+      <div>
+        <p class="mobile-nav-sheet-eyebrow">Explore</p>
+        <h3 class="mobile-nav-sheet-title">Menu</h3>
+      </div>
+      <button type="button" class="mobile-nav-sheet-close" id="mobileNavMenuClose" aria-label="Close menu">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-sheet-list">
+      <li>
+        <a href="#why-us" class="mobile-nav-sheet-link" data-nav-section="why-us">
+          <span class="mobile-nav-sheet-link-icon"><i class="bi bi-patch-check" aria-hidden="true"></i></span>
+          <span class="mobile-nav-sheet-link-text">
+            <strong>Why Us</strong>
+            <small>What makes us different</small>
+          </span>
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a href="#categories" class="mobile-nav-sheet-link" data-nav-section="categories">
+          <span class="mobile-nav-sheet-link-icon"><i class="bi bi-grid" aria-hidden="true"></i></span>
+          <span class="mobile-nav-sheet-link-text">
+            <strong>Categories</strong>
+            <small>Browse property types</small>
+          </span>
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a href="#how-it-works" class="mobile-nav-sheet-link" data-nav-section="how-it-works">
+          <span class="mobile-nav-sheet-link-icon"><i class="bi bi-signpost-split" aria-hidden="true"></i></span>
+          <span class="mobile-nav-sheet-link-text">
+            <strong>How It Works</strong>
+            <small>Your journey in 4 steps</small>
+          </span>
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a href="#cta" class="mobile-nav-sheet-link" data-nav-section="cta">
+          <span class="mobile-nav-sheet-link-icon"><i class="bi bi-plus-circle" aria-hidden="true"></i></span>
+          <span class="mobile-nav-sheet-link-text">
+            <strong>List Property</strong>
+            <small>Sell or rent with us</small>
+          </span>
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Select2 -->
+  <script src="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/js/select2.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
